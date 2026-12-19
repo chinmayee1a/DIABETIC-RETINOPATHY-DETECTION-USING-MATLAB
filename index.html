@@ -9,14 +9,12 @@
 <body>
     <div class="container">
         <h1>Diabetic Retinopathy Detection System</h1>
-        <form method="POST" enctype="multipart/form-data" action="http://localhost:8080/processImage">
+        <form method="POST" enctype="multipart/form-data" action="/processImage">
             <label for="fileUpload">Upload Retinal Image:</label>
             <input type="file" id="fileUpload" name="image" accept="image/*" required>
-            <button type="submit">Detect</button>
+            <button type="submit">Analyze image</button>
         </form>
-        <div id="result">
-            <!-- Results will appear here -->
-        </div>
+        <p>The server returns the estimated grade as JSON.</p>
     </div>
 </body>
 </html>
